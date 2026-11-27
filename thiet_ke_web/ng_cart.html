@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Hồng Trà Ngô Gia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ng_cart.css">
+</head>
+<body>
+
+    <!-- Phần đầu trang 
+    <header class="header">
+        <div class="container header-box">
+            <nav class="menu">
+                <ul>
+                    <li><a href="mau.htm">Giới thiệu</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                    <li><a href="#">Cửa hàng</a></li>
+                    <li><a href="ng_cart.html" class="active">Giỏ hàng</a></li>
+                </ul>
+            </nav>
+
+            <div class="logo">
+                <a href="mau.htm">
+                    <img src="img/ng-logo.png" alt="Logo Hồng Trà Ngô Gia">
+                </a>
+            </div>
+
+            <div class="header-right">
+                <a href="#" class="link-contact">Liên hệ</a>
+                <a href="#" class="btn-red">Tư vấn nhượng quyền</a>
+                <a href="https://www.wujiatea.com.tw/" target="_blank" class="btn-blue">Taiwan Wujia</a>
+            </div>
+        </div>
+    </header>
+-->
+    <!-- Đường dẫn trang -->
+    <section class="breadcrumb">
+        <div class="container">
+            <h1>Giỏ hàng</h1>
+            <p>
+                <a href="mau.htm">Trang chủ</a> &gt;
+                <span>Giỏ hàng</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Nội dung giỏ hàng -->
+    <main class="cart-section">
+        <div class="container cart-layout">
+
+            <!-- Cột trái: Bảng sản phẩm -->
+            <div class="cart-left">
+                <div class="table-box">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Sản phẩm</th>
+                                <th>Đơn giá</th>
+                                <th>Số lượng</th>
+                                <th>Thành tiền</th>
+                                <th>Xóa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="img/ng-sp-1.jpg" alt="Trà Ô Long Bạch Đào">
+                                        <div>
+                                            <h4>Trà Ô Long Bạch Đào</h4>
+                                            <p>Size L - 50% đường, ít đá</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="price">19.000 đ</td>
+                                <td>
+                                    <div class="qty-box">
+                                        <button type="button">-</button>
+                                        <input type="text" value="2">
+                                        <button type="button">+</button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">38.000 đ</td>
+                                <td>
+                                    <button type="button" class="btn-delete" title="Xóa sản phẩm">×</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="img/ng-sp-2.jpg" alt="Hồng Trà Đài Loan">
+                                        <div>
+                                            <h4>Hồng Trà Đài Loan</h4>
+                                            <p>Size L - Trân châu đen, 70% đường</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="price">21.000 đ</td>
+                                <td>
+                                    <div class="qty-box">
+                                        <button type="button">-</button>
+                                        <input type="text" value="1">
+                                        <button type="button">+</button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">21.000 đ</td>
+                                <td>
+                                    <button type="button" class="btn-delete" title="Xóa sản phẩm">×</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="img/ng-sp-3.jpg" alt="Trà Sữa Sương Sáo">
+                                        <div>
+                                            <h4>Trà Sữa Sương Sáo Ngô Gia</h4>
+                                            <p>Size L - 50% đường, ít đá</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="price">26.000 đ</td>
+                                <td>
+                                    <div class="qty-box">
+                                        <button type="button">-</button>
+                                        <input type="text" value="2">
+                                        <button type="button">+</button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">52.000 đ</td>
+                                <td>
+                                    <button type="button" class="btn-delete" title="Xóa sản phẩm">×</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="product-info">
+                                        <img src="img/ng-sp-4.jpg" alt="Trà Xanh Hoa Nhài">
+                                        <div>
+                                            <h4>Trà Xanh Hoa Nhài</h4>
+                                            <p>Size M - 30% đường, ít đá</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="price">19.000 đ</td>
+                                <td>
+                                    <div class="qty-box">
+                                        <button type="button">-</button>
+                                        <input type="text" value="1">
+                                        <button type="button">+</button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">19.000 đ</td>
+                                <td>
+                                    <button type="button" class="btn-delete" title="Xóa sản phẩm">×</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+            <div class="cart-right">
+                <div class="box coupon-box">
+                    <h3>Mã giảm giá</h3>
+                    <form action="#">
+                        <input type="text" placeholder="Nhập mã giảm giá">
+                        <button type="submit">Áp dụng</button>
+                    </form>
+                </div>
+
+                <div class="box summary-box">
+                    <h3>Tổng kết đơn hàng</h3>
+                    <ul>
+                        <li>
+                            <span>Tạm tính</span>
+                            <b>130.000 đ</b>
+                        </li>
+                        <li>
+                            <span>Phí vận chuyển</span>
+                            <b>15.000 đ</b>
+                        </li>
+                        <li class="total-row">
+                            <span>Tổng thanh toán</span>
+                            <b class="total-price">145.000 đ</b>
+                        </li>
+                    </ul>
+                    <button type="button" class="btn-checkout"> thanh toán</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Chân trang 
+    <footer class="footer">
+        <div class="container footer-box">
+            <div class="footer-info">
+                <img src="img/ng-footer-logo.png" alt="Hồng Trà Ngô Gia" class="footer-logo">
+                <h4>THÔNG TIN LIÊN HỆ</h4>
+                <p><b>Địa chỉ:</b> Số 19 Đường số 3, Khu dân cư Nam Long, Ấp 4, Xã Bến Lức, Tỉnh Tây Ninh, Việt Nam</p>
+                <p><b>Tư vấn nhượng quyền:</b> (Thứ 2 - Thứ 6 / 8:00 - 17:00)<br>
+                   Khu vực miền Nam: 0965 210 839 (Zalo)<br>
+                   Khu vực miền Bắc: 0933 074 806 (Zalo)</p>
+                <p><b>Marketing:</b> marketingngogia@gmail.com</p>
+                <p><b>CSKH:</b> hongtrangogia01cskh@gmail.com</p>
+                <p><b>Phone:</b> 02-723-979-518</p>
+            </div>
+
+            <div class="footer-img">
+                <img src="img/ng-miniapp.png" alt="Order nhanh bằng Mini App">
+            </div>
+        </div>
+
+        <div class="copyright">
+            Copyright © 2026 Hồng Trà Ngô Gia
+        </div>
+    </footer>
+    -->
+
+</body>
+</html>
