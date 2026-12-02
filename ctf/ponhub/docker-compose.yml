@@ -1,0 +1,10 @@
+
+services:
+  chall:
+    build: .
+    ports:
+      - "30014:30014"
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+

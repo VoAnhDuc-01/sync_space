@@ -9,7 +9,7 @@ int prime[MAXN];
 
 int main(){
     fast_io
-     freopen("input.txt", "r", stdin);
+    freopen("input.txt", "r", stdin);
      freopen("output.txt", "w", stdout);
 
 }

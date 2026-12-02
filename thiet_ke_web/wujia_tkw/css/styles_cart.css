@@ -1,0 +1,242 @@
+:root {
+    --nen-trang: #ffffff;
+    --nen-xam: #f8f9fa;
+    --nen-hover: #f0f0f0;
+    --chu-chinh: #000000;
+    --chu-mo: #666666;
+    --chu-duongdan: #d9e6f2;
+    --vien-dam: #cccccc;
+    --vien-nhat: #e6e6e6;
+    --vien-rat-nhat: #eeeeee;
+    --nut-xanh: #007bff;
+    --nut-xanh-hover: #0056b3;
+    --nut-do: #dc3545;
+    --chu-trang: #ffffff;
+}
+
+@font-face {
+  font-family: 'font chu thu 1';
+  src: url("../fonts/ICIEL-Cadena (2).otf");
+}
+@font-face {
+  font-family: 'font chu thu 2';
+  src: url("../fonts/Coiny-Regular.ttf");
+}
+@font-face {
+  font-family: 'font chu thu 3';
+  src: url("../fonts/Montserrat-Bold.ttf");
+}
+@font-face {
+  font-family: 'font chu thu 4';
+  src: url("../fonts/SVN-Paula-Natalie.otf");
+}
+
+body {
+  font-family: 'font chu thu 3';
+  font-size: 15px;
+  background-color: var(--nen-xam);
+  color: var(--chu-chinh);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.header {
+  color: var(--nen-xam);
+  font-family: 'font chu thu 1';
+  margin: 0 0 5px 0;
+}
+
+.header-box {
+  background-image: url("../images/sss.png");
+  background-size: cover;
+  background-position: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+}
+
+.duongdan {
+  font-size: 14px;
+  color: var(--chu-duongdan);
+}
+
+.duongdan a {
+  color: var(--chu-trang);
+  text-decoration: none;
+}
+
+.duongdan a:hover {
+  text-decoration: underline;
+}
+
+.khunggiohang {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  background-color: var(--nen-trang);
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid var(--vien-nhat);
+}
+
+.dongtieude {
+  display: flex;
+  font-weight: bold;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--vien-nhat);
+}
+
+.dongsanpham {
+  display: flex;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--vien-rat-nhat);
+}
+
+.cotsp   { 
+  width: 45%; 
+}
+.cotgia  { 
+  width: 15%; 
+  text-align: center; }
+.cotsl   { 
+  width: 15%; 
+  text-align: center; }
+.cottien { 
+  width: 15%; 
+  text-align: center; font-weight: bold; }
+.cotxoa  { 
+  width: 10%; 
+  text-align: center; }
+
+.spchitiet {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.anhsp {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--vien-rat-nhat);
+}
+
+.tensp {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.motasp {
+  font-size: 13px;
+  color: var(--chu-mo);
+}
+
+.hopsl {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--vien-dam);
+  border-radius: 5px;
+}
+
+.nutsl {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background-color: var(--nen-trang);
+  font-size: 16px;
+}
+
+.nutsl:hover {
+  background-color: var(--nen-hover);
+}
+
+.sosl {
+  width: 32px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.nutxoa {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--vien-dam);
+  background-color: var(--nen-xam);
+  font-size: 16px;
+}
+
+.nutxoa:hover {
+  background-color: var(--nut-do);
+  color: var(--chu-trang);
+  border-color: var(--nut-do);
+}
+.khungtongket {
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto 40px auto;
+  background-color: var(--nen-trang);
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid var(--vien-nhat);
+}
+
+.tieudetongket {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.dongtongket {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.giatongketcuoicungdatrutienship {
+  font-weight: bold;
+}
+
+.dongtongcong {
+  border-top: 1px dashed var(--vien-dam);
+  padding-top: 15px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.giatong {
+  color: var(--nut-do);
+}
+
+.nutthanhtoan {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--nut-xanh);
+  color: var(--chu-trang);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.nutthanhtoan:hover {
+  background-color: var(--nut-xanh-hover);
+}
+
+.dongtieptuc {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.linktieptuc {
+  color: var(--nut-xanh);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.linktieptuc:hover {
+  text-decoration: underline;
+}

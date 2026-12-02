@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#EAE3D7"/>
+  <path d="M180 370 L340 175 L455 310 L535 225 L650 370 Z" fill="#0E4D3B" opacity="0.22"/>
+  <circle cx="575" cy="145" r="36" fill="#C47A2B" opacity="0.35"/>
+  <text x="400" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#586661">Lạc Việt Travel</text>
+</svg>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Lạc Việt Travel — Đặt tour du lịch 3 miền Bắc, Trung, Nam đa ngôn ngữ (VI/EN/ZH), quy đổi tiền tệ tự động, giỏ hàng tích hợp voucher và lịch sử đặt tour.">
+  <title>Lạc Việt Travel · Hành trình di sản ba miền</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="index" data-base="">
+  <a class="skip-link" href="#main" data-i18n="skipToMain">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <!-- Hero với Video nền YouTube KN-BXuduy30 + Poster Fallback an toàn -->
+    <section class="hero-video" aria-label="Hero">
+      <div class="hero-media">
+        <img class="hero-poster" src="assets/images/banner-home.jpg" alt="Cảnh đẹp di sản Việt Nam">
+        <div class="hero-yt-box" id="hero-yt-box" data-yt-id="KN-BXuduy30" aria-hidden="true">
+          <iframe
+            id="hero-yt-player"
+            class="hero-yt-frame"
+            data-yt-src="https://www.youtube.com/embed/KN-BXuduy30?autoplay=1&amp;mute=1&amp;controls=0&amp;start=12&amp;playsinline=1&amp;rel=0&amp;iv_load_policy=3&amp;fs=0&amp;disablekb=1&amp;cc_load_policy=0&amp;enablejsapi=1"
+            title="Video nền du lịch Việt Nam"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            tabindex="-1"
+          ></iframe>
+        </div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-controls">
+        <button type="button" class="hero-ctrl-btn" id="hero-video-toggle" data-i18n="heroPauseVideo" hidden>Tắt video nền</button>
+      </div>
+
+      <div class="container hero-content">
+        <span class="hero-kicker" data-i18n="heroKicker">Khám phá Việt Nam 3 miền · 15 hành trình tuyển chọn</span>
+        <h1 data-i18n="heroTitle">Chạm vào vẻ đẹp di sản từ Bắc chí Nam</h1>
+        <p class="hero-lead" data-i18n="heroLead">Hành trình văn hóa, thiên nhiên kỳ vĩ và ẩm thực bản địa. Minh bạch giá vé người lớn & trẻ em theo từng tour, áp dụng voucher trực tiếp trong giỏ hàng.</p>
+
+        <form class="quick-search" id="quick-search-form">
+          <label>
+            <span data-i18n="quickDest">Điểm đến / từ khóa</span>
+            <input type="search" name="q" data-i18n-placeholder="quickDestPh" placeholder="Hà Nội, Sa Pa, Nha Trang…">
+          </label>
+          <label>
+            <span data-i18n="quickRegion">Vùng miền</span>
+            <select name="region">
+              <option value="" data-i18n="allRegions">Tất cả 3 miền</option>
+              <option value="bac" data-i18n="navBac">Miền Bắc</option>
+              <option value="trung" data-i18n="navTrung">Miền Trung</option>
+              <option value="nam" data-i18n="navNam">Miền Nam</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="quickDate">Ngày khởi hành</span>
+            <input type="date" name="date" min="2026-12-01">
+          </label>
+          <label>
+            <span data-i18n="quickBudget">Mức giá tối đa</span>
+            <select name="maxVnd" id="quick-budget">
+              <option value="" data-i18n="anyBudget">Mọi mức giá</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-accent" data-i18n="quickSubmit">Tìm tour ngay</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3 Vùng Miền Bắc – Trung – Nam -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="regionsEyebrow">Khám phá theo vùng miền</span>
+            <h2 data-i18n="regionsTitle">Ba miền Việt Nam – Ba sắc thái di sản</h2>
+            <p data-i18n="regionsSub">Mỗi trang vùng miền mang một diện mạo banner riêng cùng giai điệu dân ca giao hưởng đặc trưng.</p>
+          </div>
+          <a class="btn btn-outline" href="tours.html" data-i18n="viewAllTours">Xem tất cả 15 tour →</a>
+        </div>
+        <div class="region-grid" id="home-regions"></div>
+      </div>
+    </section>
+
+    <!-- 3 Tour tiêu biểu (giữ trang chủ gọn gàng, sạch bố cục) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="featuredEyebrow">Hành trình tiêu biểu</span>
+            <h2 data-i18n="featuredTitle">Gợi ý nổi bật từ 3 miền</h2>
+            <p data-i18n="featuredSub">Tuyển chọn gọn gàng mỗi miền một hành trình đặc sắc — nhấn "Xem tất cả 15 tour" để lọc theo ngày đi và ngân sách.</p>
+          </div>
+          <a class="btn" href="tours.html" data-i18n="viewAllTours">Xem tất cả 15 tour →</a>
+        </div>
+        <div class="tour-grid" id="home-featured"></div>
+      </div>
+    </section>
+
+    <!-- Teaser Trang Lịch sử du lịch -->
+    <section class="section">
+      <div class="container">
+        <div class="story-band">
+          <div>
+            <span class="eyebrow" style="color:#f6d39c" data-i18n="storyEyebrow">Dòng chảy di sản</span>
+            <h2 data-i18n="storyTitle">Lịch sử hình thành & phát triển du lịch Việt Nam</h2>
+            <p data-i18n="storyDesc">Từ những chuyến tàu xuyên Việt đầu thế kỷ XX đến kỷ nguyên du lịch xanh bền vững ngày nay — khám phá câu chuyện văn hóa đằng sau mỗi cung đường.</p>
+          </div>
+          <a class="btn btn-accent btn-lg" href="lich-su.html" data-i18n="storyCta">Đọc trang lịch sử du lịch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Liên hệ & Góp ý ngay trên Trang chủ -->
+    <section class="section section-alt" id="contact-feedback">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="contactEyebrow">Kết nối & Lắng nghe</span>
+            <h2 data-i18n="contactTitle">Liên hệ & Góp ý khách hàng</h2>
+          </div>
+        </div>
+
+        <div class="contact-feedback-grid">
+          <aside class="card-panel">
+            <h3 data-i18n="contactCardTitle">Thông tin liên hệ</h3>
+            <p class="muted" style="font-size:0.92rem" data-i18n="contactCardDesc">Đội ngũ tư vấn Lạc Việt Travel hỗ trợ thiết kế lịch trình, đặt đoàn và xuất hóa đơn nhanh chóng.</p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label" data-i18n="contactHotline">Hotline tư vấn (07:30 – 21:30)</span>
+                <strong>1900 6886 · (+84) 28 3835 2020</strong>
+              </li>
+              <li>
+                <span class="contact-label" data-i18n="contactEmail">Email hỗ trợ</span>
+                <strong>hotro@lacviettravel.vn</strong>
+              </li>
+              <li>
+                <span class="contact-label" data-i18n="contactAddress">Trụ sở chính</span>
+                <strong data-i18n="contactAddressVal">280 An Dương Vương, Quận 5, TP. Hồ Chí Minh</strong>
+              </li>
+              <li>
+                <span class="contact-label" data-i18n="contactBranches">Văn phòng 3 miền</span>
+                <div class="branch-tags">
+                  <span class="branch-tag" data-i18n="branchNorth">Hà Nội: 36 Phố Hàng Bông</span>
+                  <span class="branch-tag" data-i18n="branchCentral">Đà Nẵng: 112 Bạch Đằng</span>
+                  <span class="branch-tag" data-i18n="branchSouth">TP.HCM: 280 An Dương Vương</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="card-panel">
+            <h3 data-i18n="feedbackCardTitle">Gửi góp ý của bạn</h3>
+            <p class="muted" style="font-size:0.92rem" data-i18n="feedbackCardDesc">Ý kiến của bạn giúp chúng tôi nâng cao chất lượng dịch vụ mỗi ngày.</p>
+
+            <form id="home-feedback-form" novalidate>
+              <label class="field">
+                <span data-i18n="fbName">Họ và tên *</span>
+                <input name="name" type="text" required maxlength="100" data-i18n-placeholder="fbNamePh" placeholder="Nguyễn Minh Anh">
+              </label>
+              <label class="field">
+                <span data-i18n="fbEmail">Email liên hệ *</span>
+                <input name="email" type="email" required maxlength="200" data-i18n-placeholder="fbEmailPh" placeholder="minhanh@example.com">
+              </label>
+              <div class="field" style="margin-bottom:16px">
+                <span data-i18n="fbRating" style="font-size:0.92rem;font-weight:600">Đánh giá trải nghiệm *</span>
+                <input type="hidden" name="rating" id="fb-rating-input" value="5">
+                <div class="star-picker" role="group" aria-label="Rating">
+                  <button type="button" class="star-btn is-active" data-star-val="1">1 ★</button>
+                  <button type="button" class="star-btn is-active" data-star-val="2">2 ★</button>
+                  <button type="button" class="star-btn is-active" data-star-val="3">3 ★</button>
+                  <button type="button" class="star-btn is-active" data-star-val="4">4 ★</button>
+                  <button type="button" class="star-btn is-active" data-star-val="5">5 ★</button>
+                </div>
+              </div>
+              <label class="field">
+                <span data-i18n="fbMessage">Nội dung góp ý (tối thiểu 10 ký tự) *</span>
+                <textarea name="message" required minlength="10" maxlength="1500" data-i18n-placeholder="fbMessagePh" placeholder="Chia sẻ cảm nhận về hành trình, hướng dẫn viên hoặc website…"></textarea>
+              </label>
+              <button type="submit" class="btn" data-i18n="fbSubmit">Gửi góp ý</button>
+              <div id="feedback-alert" hidden></div>
+            </form>
+          </div>
+        </div>
+
+        <h3 style="margin-top:38px;margin-bottom:6px" data-i18n="fbRecentTitle">Phản hồi gần đây từ du khách</h3>
+        <div class="feedback-list" id="home-feedback-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

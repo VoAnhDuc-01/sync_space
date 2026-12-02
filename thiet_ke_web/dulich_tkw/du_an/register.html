@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Đăng ký thành viên mới tại Lạc Việt Travel với xác thực Google reCAPTCHA Tôi không phải người máy.">
+  <title>Đăng Ký · Lạc Việt Travel</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/captcha.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="register" data-base="">
+  <a class="skip-link" href="#main" data-i18n="skipToMain">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="main" class="container">
+    <div class="auth-shell">
+      <aside class="auth-visual">
+        <img src="assets/images/auth-cover.jpg" alt="Cảnh sắc cao nguyên Việt Nam">
+        <div class="auth-visual-copy">
+          <h2 data-i18n="authVisualTitle">Hành trình Việt Nam trong tầm tay</h2>
+          <p data-i18n="authVisualDesc">Lưu danh sách tour yêu thích, áp mã ưu đãi thành viên và theo dõi lịch khởi hành thuận tiện.</p>
+        </div>
+      </aside>
+
+      <div class="auth-form-pane">
+        <h1 style="font-size:2rem;margin-bottom:8px" data-i18n="registerTitle">Đăng ký thành viên mới</h1>
+        <p class="muted" style="margin-bottom:22px;font-size:0.93rem" data-i18n="registerSub">Tạo tài khoản miễn phí để nhận ưu đãi voucher và quản lý lịch sử đặt tour.</p>
+
+        <form id="auth-form" novalidate>
+          <label class="field">
+            <span data-i18n="regNameLabel">Họ và tên *</span>
+            <input name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Nguyễn Minh Anh">
+          </label>
+          <label class="field">
+            <span data-i18n="regEmailLabel">Địa chỉ email *</span>
+            <input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="minhanh@example.com">
+          </label>
+          <label class="field">
+            <span data-i18n="regPassLabel">Mật khẩu (tối thiểu 8 ký tự) *</span>
+            <input name="password" type="password" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="••••••••">
+          </label>
+          <label class="field">
+            <span data-i18n="regConfirmLabel">Nhập lại mật khẩu *</span>
+            <input name="confirm" type="password" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="••••••••">
+          </label>
+
+          <!-- Widget CAPTCHA tương tác "Tôi không phải người máy" -->
+          <div data-captcha></div>
+
+          <div id="auth-alert" hidden></div>
+          <button type="submit" class="btn btn-lg" style="width:100%;margin-top:6px" data-i18n="regSubmit">Hoàn tất đăng ký</button>
+        </form>
+
+        <p style="margin-top:20px;font-size:0.93rem">
+          <span data-i18n="hasAccountAlready">Đã có tài khoản?</span>
+          <a href="login.html" style="font-weight:700;color:var(--brand)" data-i18n="loginLink">Đăng nhập tại đây</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

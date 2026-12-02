@@ -1,31 +1,25 @@
 #include <bits/stdc++.h>
 using namespace std;
+using ll=unsigned long long;
 
-#define fast_io ios_base::sync_with_stdio(false); cin.tie(NULL);
-
-int k(int n)
-{
-    if(n<2) return 0;
-    else 
-    {
-        for(int i=2;i<=n/i;i++)
-        {
-            if(n%i==0) return 0;
-        }
-    } return 1;
-}
-
-
-
-int main() 
-{
-    freopen("input.txt", "r", stdin);
+int main() {
+     freopen("input.txt", "r", stdin);
      freopen("output.txt", "w", stdout);
-    
-    char c;
-    while(cin>>c)
+    int n;int d=0;ll tich=1;map<int,int> mp;
+    while(cin>>n)
     {
-    if((c-'0')%2==0) cout<<c;
-    }  
+        if(1<= n and n <= 9)
+        {
+            mp[n]++;
+        }
+        else {
+            cout<<-1; return 0;}
+    } 
+
+    d=mp.size();
+
+    for(int i=1;i<=d;i++)
+    {
+        tich*=i;
+    } cout<<tich;
 }
- 

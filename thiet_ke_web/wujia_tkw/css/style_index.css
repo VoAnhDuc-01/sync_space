@@ -1,0 +1,441 @@
+:root{
+    --nen: #E3F2FD;
+    --xanh-nhat: #90CAF9;
+    --do-nhat: #ef8c96;
+    --xanh-chinh: #2196F3;
+    --xanh-dam: #0D47A1;
+    --do-ngogia: #E31E24;
+    --xanh-ngogia: #002B7F;
+    --den: #111111;
+    --xam-camnhan: rgba(255, 255, 255, 0.9);
+}
+
+body{
+    margin: 0;
+    background-image: url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+@font-face {
+    font-family: 'ICIEL-Cadena';
+    src: url('../fonts/ICIEL-Cadena.otf') format('truetype');
+
+
+
+}
+
+@font-face {
+    font-family: 'SVN-Paula-Natalie';
+    src: url('../fonts/SVN-Paula-Natalie.otf') format('truetype');
+
+}
+
+@font-face {
+    font-family: 'Montserrat-Bold';
+    src: url('../fonts/Montserrat-Bold.otf') format('truetype');
+
+}
+.nhac-nen{
+    z-index: 999;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 110px;
+    height: 35px;
+    opacity: 0.35;
+    border-radius: 20px;
+    
+}
+.nhac-nen:hover{
+    opacity: 1;
+}
+.tieu-de-muc{
+    margin-left: 20px;
+    color: var(--xanh-dam);
+    border-left: 5px solid var(--xanh-chinh);
+    padding-left: 10px;
+}
+.header{
+    display: grid;position: sticky;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;background-color: white;
+    padding: 12px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    
+
+
+    top: 0;
+    z-index: 100;
+}
+.nav-left{
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    padding-right: 40px;
+    justify-content: flex-end;
+}
+
+.nav-right{
+    display: flex;
+    justify-content: flex-start;align-items: center;
+    gap: 16px;
+    padding-left: 40px;
+}
+
+.logo-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    width: 85px;
+    height: auto;
+    transition: 0.3s;
+}
+.logo:hover{
+    transform: scale(1.06);
+}
+
+.nav-text{
+    color: var(--den);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 11pt;
+    letter-spacing: 0.5px;
+    transition: 0.2s;
+    font-family: 'Montserrat-Bold', sans-serif;
+}
+.nav-text:hover{
+    color: var(--do-ngogia);
+}
+
+.button-red{
+    font-family: 'Montserrat-Bold', sans-serif;
+    background-color: var(--do-ngogia);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 11pt;
+    padding: 12px 24px;
+    border-radius: 12px;
+    transition: 0.25s;
+    
+}
+.button-red:hover{
+    background-color: var(--do-nhat);
+    transform: translateY(-2px);
+}
+
+.button-blue{
+    background-color: var(--xanh-ngogia);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.25s;
+    font-weight: 700;
+    font-size: 11pt;
+    padding: 12px 24px;
+    font-family: 'Montserrat-Bold', sans-serif;
+}
+.button-blue:hover{
+    background-color: var(--xanh-nhat);
+    transform: translateY(-2px);
+}
+
+
+.banner-video-contaner{
+    position: relative;
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--xanh-ngogia);
+}
+
+.banner-video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+}
+
+.banner-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 25, 65, 0.45);
+    z-index: 2;
+}
+
+.banner-content{
+    position: relative;
+    z-index: 3;
+    color: white;
+    padding: 20px;
+    max-width: 720px;
+}
+
+.banner-content h1{
+    font-size: 28pt;
+    margin-top: 0;
+    margin-bottom: 14px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    font-family: 'ICIEL-Cadena', sans-serif;
+}
+
+.banner-content p{
+    font-size: 12pt;
+    margin: 0 auto 28px auto;
+    line-height: 1.6;
+    font-family: 'SVN-Paula-Natalie', sans-serif;
+}
+
+.banner-button{
+    display: inline-block;
+    background-color: var(--do-ngogia);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12pt;
+    padding: 13px 32px;
+    border-radius: 12px;
+    transition: 0.3s;
+    font-family: 'Montserrat-Bold', sans-serif;
+}
+.banner-button:hover{
+    background-color: var(--do-nhat);
+    transform: translateY(-3px);
+}
+
+.tieu-de-muc{
+    margin-left: 20px;
+    color: var(--xanh-dam);
+    border-left: 5px solid var(--xanh-chinh);
+    padding-left: 10px;
+    font-family: 'ICIEL-Cadena', sans-serif;
+}
+
+.all-catorgory-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.item-catorgory-container{
+    position: relative;
+    height: 160px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    align-items: end;
+    justify-items: center;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.item-catorgory-container:hover{
+    transform: translateY(-4px);
+}
+.img-category{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(75%);
+    transition: 0.3s;
+}
+.item-catorgory-container:hover .img-category{
+    transform: scale(1.06);
+    filter: brightness(85%);
+}
+
+.name-category{
+    position: relative;
+    z-index: 1;
+    font-size: 13pt;
+    color: white;
+    font-weight: bold;
+    font-family: 'Montserrat-Bold', sans-serif;
+    margin: 0;
+}
+
+.all-products-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 15px;
+}
+.item-products-container{
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    display: grid;place-items: center;
+    padding: 15px;
+    transition: 0.35s;
+}
+.item-products-container:hover{
+    background: rgba(255, 255, 255, 0.95);
+    transform: translateY(-6px);
+}
+
+.product-tittle{
+    font-size: 16pt;
+    color: var(--xanh-dam);
+    font-family: 'Montserrat-Bold', sans-serif;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.product-price{
+    font-size: 14pt;
+    color: var(--xanh-chinh);
+    font-weight: bold;
+    font-family: 'Montserrat-Bold', sans-serif;
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+.nut-dat-mon{
+    background: var(--xanh-dam);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 11pt;
+    font-family: 'Montserrat-Bold', sans-serif;
+    cursor: pointer;
+    transition: 0.25s;
+}
+.nut-dat-mon:hover{
+    background: var(--xanh-chinh);
+}
+.product-image{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.cam-nhan-section{
+    padding: 30px 20px;
+}
+.tieu-de-giua{
+    text-align: center;
+    color: var(--xanh-ngogia);
+    font-family: 'Montserrat-Bold', sans-serif;
+    font-size: 20pt;
+    margin-bottom: 25px;
+}
+.cam-nhan-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.item-cam-nhan{
+    background: var(--xam-camnhan);
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+.item-cam-nhan:hover{
+    background: white; transform: translateY(-5px);
+}
+.dau-ngoac{
+    font-size: 38pt;line-height: 1;
+    color: var(--xanh-ngogia);
+    font-weight: bold;
+}
+.noi-dung-cam-nhan{
+    font-size: 11pt;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.khach-hang-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.khach-info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar-khach{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.ten-khach{
+    color: var(--xanh-ngogia);
+    font-family: 'Montserrat-Bold', sans-serif;
+    font-size: 11pt;
+}
+
+.sao-danh-gia{
+    color: var(--do-ngogia);
+    font-size: 14pt;
+}
+.footer{
+    background-image:linear-gradient(rgba(5, 25, 65, 0.7), rgba(5, 25, 65, 0.7)), url('../images/bgfooter.jpg');
+    background-repeat:no-repeat repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    margin-top: 30px;
+}
+.foter-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 35px 50px;
+    align-items: start;
+}
+.item-footer-container{
+    display: grid;
+    gap: 10px;
+}
+.item-footer-container h3{
+    color: var(--xanh-nhat);
+    font-family: 'Montserrat-Bold', sans-serif;
+    font-size: 13pt;
+    margin: 0 0 8px 0;
+    border-bottom: 2px solid var(--xanh-chinh);
+    padding-bottom: 8px;
+}
+.item-footer-container p{
+    margin: 0;
+    font-size: 10.5pt;
+    line-height: 1.6;
+}
+
+.footer-bottom{
+    background: var(--xanh-dam);
+    text-align: center;
+    padding: 14px;
+    font-size: 10pt;
+}
+
+.footer-bottom p{
+    margin: 0;
+}
